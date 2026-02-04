@@ -1,0 +1,26 @@
+{
+  "Almoradí": {
+    "estándar": "24h",
+    "urgente": "mismo día", 
+    "costo": "0€",
+    "recomendación": "¡Recogida gratis en nuestro taller! Te invitamos a un café."
+  },
+  "Dolores": {
+    "estándar": "2-3 días",
+    "urgente": "24-48h",
+    "costo": "5,90€",
+    "recomendación": "Para empresas en Dolores hacemos entregas programadas sin costo extra."
+  },
+  "Orihuela": {
+    "estándar": "1-2 días", 
+    "urgente": "24h",
+    "costo": "5,90€",
+    "recomendación": "Tenemos varios clientes en Orihuela. ¿Es para equipo corporativo?"
+  },
+  "Callosa": {
+    "estándar": "3-4 días",
+    "urgente": "48h", 
+    "costo": "5,90€",
+    "recomendación": "Recomiendo envío estándar para Callosa. Sale perfecto."
+  }
+}

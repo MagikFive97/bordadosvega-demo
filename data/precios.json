@@ -1,0 +1,16 @@
+{
+  "camisetas": {
+    "básica": "14,90€",
+    "premium": "18,50€", 
+    "técnica": "22,90€"
+  },
+  "sudaderas": {
+    "capucha": "29,90€",
+    "deportiva": "34,90€"
+  },
+  "bordados": {
+    "pequeño": "3,50€",
+    "mediano": "5,90€",
+    "grande": "8,90€"
+  }
+}
